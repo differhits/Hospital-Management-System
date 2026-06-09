@@ -1,6 +1,7 @@
 package com.hospitalmanagement.service;
 
 import com.hospitalmanagement.model.Appointment;
+import com.hospitalmanagement.util.FileManager;
 
 import java.util.ArrayList;
 
@@ -9,7 +10,11 @@ public class AppointmentService {
     private ArrayList<Appointment> appointments = new ArrayList<>();
 
     public void addAppointment(Appointment appointment) {
+
         appointments.add(appointment);
+        FileManager.saveAppointment(
+                appointment.toFileString()
+        );
         System.out.println("Appointment booked successfully.");
     }
 

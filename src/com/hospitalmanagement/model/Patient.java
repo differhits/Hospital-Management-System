@@ -79,4 +79,7 @@ public class Patient {
                 disease + "," +
                 phoneNumber;
     }
+    public static void setIdCounter(int id) {
+        idCounter = id;
+    }
 }

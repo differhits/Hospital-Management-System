@@ -3,6 +3,7 @@ package com.hospitalmanagement.service;
 import com.hospitalmanagement.model.Bill;
 import com.hospitalmanagement.model.Doctor;
 import com.hospitalmanagement.model.Patient;
+import com.hospitalmanagement.util.FileManager;
 
 import java.util.ArrayList;
 
@@ -22,6 +23,9 @@ public class BillingService {
                 );
 
         bills.add(bill);
+        FileManager.saveBill(
+                bill.toFileString()
+        );
 
         System.out.println(bill);
     }

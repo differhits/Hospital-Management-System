@@ -1,2 +1,3 @@
-1001,h,5,h,n,h,5
-1001,h,5,g,f,f,5
+1001,Aryan ,25,male,b+,fever,823744455
+1002,yash,45,male,a+,fever,5623744566
+1003,arwaz,52,male,a+,maleria,756213421

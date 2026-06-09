@@ -7,6 +7,7 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.util.ArrayList;
 
+
 public class FileManager {
 
     public static void createFiles() {
@@ -116,5 +117,37 @@ public class FileManager {
         }
 
         return doctorData;
+    }
+    public static void saveAppointment(String data) {
+
+        try {
+
+            FileWriter writer =
+                    new FileWriter("appointments.txt", true);
+
+            writer.write(data + "\n");
+
+            writer.close();
+
+        } catch (Exception e) {
+
+            System.out.println("Error saving appointment.");
+        }
+    }
+    public static void saveBill(String data) {
+
+        try {
+
+            FileWriter writer =
+                    new FileWriter("bills.txt", true);
+
+            writer.write(data + "\n");
+
+            writer.close();
+
+        } catch (Exception e) {
+
+            System.out.println("Error saving bill.");
+        }
     }
 }

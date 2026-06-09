@@ -60,4 +60,7 @@ public class Doctor {
                 consultationFee + "," +
                 phoneNumber;
     }
+    public static void setIdCounter(int id) {
+        idCounter = id;
+    }
 }

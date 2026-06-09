@@ -79,6 +79,15 @@ public class PatientService {
 
             patients.add(patient);
         }
+        int maxId = 1000;
+
+        for (Patient patient : patients) {
+            if (patient.getPatientId() > maxId) {
+                maxId = patient.getPatientId();
+            }
+        }
+
+        Patient.setIdCounter(maxId + 1);
     }
     public boolean updatePatient(int patientId,
                                  String newName,

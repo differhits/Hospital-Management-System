@@ -65,6 +65,15 @@ public class DoctorService {
 
             doctors.add(doctor);
         }
+        int maxId = 500;
+
+        for (Doctor doctor : doctors) {
+            if (doctor.getDoctorId() > maxId) {
+                maxId = doctor.getDoctorId();
+            }
+        }
+
+        Doctor.setIdCounter(maxId + 1);
     }
     public boolean deleteDoctorById(int doctorId) {
 

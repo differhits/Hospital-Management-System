@@ -44,4 +44,10 @@ public class Appointment {
                 "\nDate : " + date +
                 "\nTime Slot : " + timeSlot;
     }
+    public String toFileString() {
+
+        return patient.getPatientId() + "," +
+                doctor.getDoctorId() + "," +
+                date;
+    }
 }

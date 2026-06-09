@@ -44,4 +44,12 @@ public class Bill {
                 "\nMedicine Charges : ₹" + medicineCharges +
                 "\nTotal Amount : ₹" + totalAmount;
     }
+    public String toFileString() {
+
+        return patient.getPatientId() + "," +
+                doctor.getDoctorId() + "," +
+                consultationFee + "," +
+                medicineCharges + "," +
+                totalAmount;
+    }
 }
